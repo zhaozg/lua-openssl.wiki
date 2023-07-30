@@ -41,4 +41,4 @@ else
 end
 ```
 
-- close #155
+- close [#155](https://github.com/zhaozg/lua-openssl/issues/155)
